@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Completed with diagnostics">
+  <style>
+    .tri { fill: #fffbeb; stroke: #d97706; stroke-width: 3; stroke-linejoin: round; transform-origin: 32px 36px;
+           animation: pulse .9s ease-in-out 2 both; }
+    .bar { stroke: #d97706; stroke-width: 5; stroke-linecap: round; }
+    .dot { fill: #d97706; }
+    @keyframes pulse { 0%,100% { transform: scale(1); } 50% { transform: scale(1.07); } }
+    @media (prefers-reduced-motion: reduce) { .tri { animation: none !important; } }
+  </style>
+  <path class="tri" d="M32 8 L58 54 H6 Z"/>
+  <line class="bar" x1="32" y1="24" x2="32" y2="38"/>
+  <circle class="dot" cx="32" cy="46" r="3"/>
+</svg>

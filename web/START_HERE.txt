@@ -1,0 +1,29 @@
+CS COMPILER - WEB UI (IDE edition)
+==================================
+
+START HERE
+----------
+1. (Once, recommended) Run  build.bat  in the project root.
+   This rebuilds javacc.exe so the UI can show per-stage timings and
+   column numbers. The UI works without it, but those values show N/A.
+2. Double-click  start_web.bat  in this web folder.
+   It starts the local server and opens http://127.0.0.1:8000
+
+Requirements
+------------
+  Java JDK 11+ (17+ recommended)   java -version
+  Python 3.9+                      python --version
+  No internet, npm or build step is needed for the UI.
+
+Tabs
+----
+  Workspace    Editor with line numbers, Java highlighting and inline errors
+  Parallel     Run 2-4 selected programs at once (2x2 results grid)
+  Pipeline     The 7 compiler stages with live status and real timings
+  Output       Tokens, AST, Semantic, TAC, Optimized TAC, Typed IR, Bytecode...
+  Debugger     All diagnostics grouped by program and stage, prev/next errors
+  Performance  Measured timings, optimization statistics, parallel comparison
+  History      This session's compilations, reopen, before/after comparison
+
+Keyboard: Ctrl+Enter compiles the code in the editor.
+Stopping the server: press Ctrl+C in its window.

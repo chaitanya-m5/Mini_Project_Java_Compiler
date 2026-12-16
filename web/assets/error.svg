@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Compilation failed">
+  <style>
+    .ring { fill: #fef2f2; stroke: #dc2626; stroke-width: 3; stroke-dasharray: 176; stroke-dashoffset: 0;
+            animation: ring-draw .55s ease-out both; }
+    .x1, .x2 { stroke: #dc2626; stroke-width: 5; stroke-linecap: round; stroke-dasharray: 24; stroke-dashoffset: 0; }
+    .x1 { animation: x-draw .25s .45s ease-out both; }
+    .x2 { animation: x-draw .25s .65s ease-out both; }
+    .glyph { transform-origin: 32px 32px; animation: shake .5s .95s ease-in-out 1 both; }
+    @keyframes ring-draw { from { stroke-dashoffset: 176; fill-opacity: 0; } to { stroke-dashoffset: 0; fill-opacity: 1; } }
+    @keyframes x-draw { from { stroke-dashoffset: 24; } to { stroke-dashoffset: 0; } }
+    @keyframes shake { 0%,100% { transform: translateX(0); } 20% { transform: translateX(-3px); }
+                       40% { transform: translateX(3px); } 60% { transform: translateX(-2px); } 80% { transform: translateX(2px); } }
+    @media (prefers-reduced-motion: reduce) { .ring, .x1, .x2, .glyph { animation: none !important; } }
+  </style>
+  <g class="glyph">
+    <circle class="ring" cx="32" cy="32" r="28"/>
+    <line class="x1" x1="22" y1="22" x2="42" y2="42"/>
+    <line class="x2" x1="42" y1="22" x2="22" y2="42"/>
+  </g>
+</svg>

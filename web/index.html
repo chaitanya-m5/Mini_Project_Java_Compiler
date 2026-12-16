@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Java Compiler IDE</title>
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-view="workspace">
+
+<header class="topbar">
+  <div class="brand">
+    <img class="brand-logo" src="assets/favicon.svg" alt="">
+    <div>Java Compiler IDE<small>Flex/Bison &middot; TAC &middot; ASM &middot; Mini JVM</small></div>
+  </div>
+  <nav class="nav" role="tablist" aria-label="Main navigation" id="nav"></nav>
+  <div class="status-pill" id="backendPill" title="Compiler backend status"><span class="dot"></span><span class="lbl">Checking&hellip;</span></div>
+</header>
+
+<div id="banners"></div>
+
+<div class="shell">
+  <aside class="sidebar" id="programPanel" aria-label="Program selection"></aside>
+
+  <div id="mainCol" class="stack">
+
+    <section class="view active" id="view-workspace" data-title="Workspace">
+      <div class="stack">
+        <div class="card">
+          <div class="card-h">
+            <h2>Source code <span class="faint" id="activeName" style="font-weight:500"></span></h2>
+            <button class="btn sm ghost" id="clearEditorBtn" data-tip="Remove all code from the editor">Clear</button>
+          </div>
+          <div class="card-b stack" style="gap:12px">
+            <div class="editor-toolbar" id="editorToolbar"></div>
+            <div id="editorHost"></div>
+            <div class="row" id="compileControls"></div>
+          </div>
+        </div>
+        <div id="resultArea"></div>
+      </div>
+    </section>
+
+    <section class="view" id="view-parallel" data-title="Parallel"></section>
+    <section class="view" id="view-pipeline" data-title="Pipeline"></section>
+    <section class="view" id="view-output" data-title="Output"></section>
+    <section class="view" id="view-debugger" data-title="Debugger"></section>
+    <section class="view" id="view-performance" data-title="Performance"></section>
+    <section class="view" id="view-history" data-title="History"></section>
+  </div>
+</div>
+
+<div class="toasts" id="toasts" aria-live="polite"></div>
+
+<script src="js/util.js"></script>
+<script src="js/api.js"></script>
+<script src="js/highlight.js"></script>
+<script src="js/editor.js"></script>
+<script src="js/diff.js"></script>
+<script src="js/zip.js"></script>
+<script src="js/suggest.js"></script>
+<script src="js/diagnostics.js"></script>
+<script src="js/pipeline.js"></script>
+<script src="js/inspector.js"></script>
+<script src="js/programs.js"></script>
+<script src="js/perf.js"></script>
+<script src="js/history.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

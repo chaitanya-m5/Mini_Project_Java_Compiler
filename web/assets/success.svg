@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Compilation succeeded">
+  <style>
+    .ring { fill: #f0fdf4; stroke: #16a34a; stroke-width: 3; stroke-dasharray: 176; stroke-dashoffset: 0;
+            animation: ring-draw .55s ease-out both; }
+    .tick { fill: none; stroke: #16a34a; stroke-width: 5; stroke-linecap: round; stroke-linejoin: round;
+            stroke-dasharray: 40; stroke-dashoffset: 0; animation: tick-draw .35s .5s ease-out both; }
+    @keyframes ring-draw { from { stroke-dashoffset: 176; fill-opacity: 0; } to { stroke-dashoffset: 0; fill-opacity: 1; } }
+    @keyframes tick-draw { from { stroke-dashoffset: 40; } to { stroke-dashoffset: 0; } }
+    @media (prefers-reduced-motion: reduce) { .ring, .tick { animation: none !important; } }
+  </style>
+  <circle class="ring" cx="32" cy="32" r="28"/>
+  <polyline class="tick" points="20,33 29,42 45,24"/>
+</svg>
